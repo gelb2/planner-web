@@ -230,3 +230,9 @@ VITE_API_BASE_URL=http://localhost:3000/api  # Backend API URL
 - `vite.config.ts` - Build configuration
 - `tailwind.config.js` - Styling configuration
 - `tsconfig.json` - TypeScript configuration
+
+## 로컬 잔여물 금지 (사용자 지시 2026-12-04)
+
+- develop 병합, main 병합, 정식 배포가 끝난 뒤에도 로컬에만 남은 커밋·브랜치·워크트리가 있는 프로젝트는 코드·문서·브랜치를 모두 전수 진단한다.
+- 병합된 워크트리는 삭제한다.
+- 커밋·브랜치·워크트리를 로컬에만 두는 것을 절대 허용하지 않는다.
